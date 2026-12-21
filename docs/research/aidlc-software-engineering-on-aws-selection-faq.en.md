@@ -3,6 +3,7 @@
 > 🌐 **Language / 语言**: **[中文](aidlc-software-engineering-on-aws-selection-faq.md)** | **English**
 > 🔗 **Sample**: [aws-samples/sample-ai-for-software-engineering-on-aws](https://github.com/aws-samples/sample-ai-for-software-engineering-on-aws) @ `57d49e3` (read 2026-12-20)
 > 📌 **Evidence**: Restated from the repository READMEs. Minute and credit figures for the promotion and internal-page runs are the sample authors' October 2026 records. The 3.1× throughput, 6.8-day cycle, and 44% defect drop come from a **simulated organization** shipped in the sample. This page did not reproduce them, and they are not a customer commitment.
+> 🔗 **Next**: [Adapting the control plane to a Microsoft SDLC](aidlc-microsoft-adaptation-faq.en.md) — where the value sits, which scenarios fit, and the entry order from a GitHub check pack to governed MCP.
 
 ---
 

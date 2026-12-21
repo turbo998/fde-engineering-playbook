@@ -3,6 +3,7 @@
 > 🌐 **Language / 语言**: **中文 (Chinese)** | **[English](aidlc-software-engineering-on-aws-selection-faq.en.md)**
 > 🔗 **样本**: [aws-samples/sample-ai-for-software-engineering-on-aws](https://github.com/aws-samples/sample-ai-for-software-engineering-on-aws) @ `57d49e3`（2026-12-20 阅读）
 > 📌 **证据等级**: 仓库 README 转述。促销/网页交付的分钟数与 credits 是样本作者在 2026-10 的实测记录；3.1 倍、6.8 天、缺陷下降 44% 是样本内置的**模拟组织**，不是本页复现，也不是客户承诺。
+> 🔗 **续篇**: [控制面改造微软 SDLC](aidlc-microsoft-adaptation-faq.md) — 价值在哪一层、什么场景值得做、从 GitHub 检查包到受控 MCP 的切入顺序。
 
 ---
 
