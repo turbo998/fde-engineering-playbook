@@ -26,7 +26,7 @@
     "check": "npm run typecheck && npm run lint && npm test && npm run build && npm run smoke:offline && npm run check:public"
   },
   "dependencies": {
-    "@fastify/static": "10.1.4",
+    "@fastify/static": "10.1.12",
     "@github/copilot-sdk": "1.0.15",
     "fastify": "5.12.5",
     "react": "19.3.0",
@@ -40,7 +40,7 @@
     "eslint": "9.39.5",
     "tsx": "4.23.15",
     "typescript": "5.9.3",
-    "typescript-eslint": "8.70.0",
+    "typescript-eslint": "8.75.0",
     "vite": "8.3.0"
   }
 }
